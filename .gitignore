@@ -1,0 +1,10 @@
+__pycache__/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+# outputs of the example
+examples/out/
+# separate manuscript repository (own git history); not part of the package
+writeup/
+examples/data/

@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tn5linx"
+version = "0.1.0"
+description = "Absolute single-cell copy number from Tn5 fragment coincidences"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.22",
+    "pandas>=1.4",
+    "pyarrow>=8",
+    "scipy>=1.8",
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: POSIX :: Linux",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+tn5linx = "tn5linx.cli:main"
+
+[tool.setuptools]
+packages = ["tn5linx"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
